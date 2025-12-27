@@ -1,0 +1,893 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Nunito";
+}
+.header{
+    display: flex;
+    justify-content: center;
+    background-image: url(images/backgroundimg.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+    
+    background-position: center center;
+    transition: 0.5s;
+    top:0;
+    width: 100%;
+    height: 100vh;
+}
+.header::before{
+    content: "";
+    position: absolute;
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    opacity: 0.5;
+}
+.logo{
+    text-decoration: none;
+    color: white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    right: 10%;
+    top: 2%;
+    padding: 0;
+    width: 2.5%;
+    font-size: 1.3em;
+    height: 5vh;
+    border: 0.11em solid white;
+}
+.navbar{
+    list-style-type: none;
+    display: flex;
+    position: relative;
+    height: 10vh;
+    top: 1%; 
+}
+.navbar a{
+    text-decoration: none;
+    color:whitesmoke;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+.navbar a:hover{
+    color: white;
+    opacity: 1;
+    transition: 0.5s;
+}
+.dropdown{
+    width: 15%;
+}
+.secondlist{
+    background-color: white;
+    list-style: none;
+    position: absolute;
+    opacity: 0;
+    top: 70%;
+    left: 10%;
+    width: 25%;
+    padding: 0;
+    margin: 0;
+    transition: 0.5s;
+}
+.thirdlist{
+    background-color: white;
+    list-style: none;
+    width: 100%;
+    height: 15.5vh;
+    left: 100%;
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+.menu-two:hover .thirdlist{
+    opacity: 1;
+    transition: 0.5s;
+}
+.thirdlist li{
+    margin-top: 7px;
+}
+.dropdown:hover .secondlist{
+    opacity: 1;
+    transition: 0.5s;
+}
+.testimonials{
+    margin-top: 10px;
+}
+.secondlist a{
+    font-size: 0.8em;
+}
+.menu-three{
+    margin-bottom: 10px;
+}
+.secondlist li{
+    margin-left: 10px;
+    padding: 7px;
+}
+.secondlist a:hover{
+    color: #a1c289;
+}
+.secondlist a{
+    opacity: 1;
+    color: black;
+}
+li{
+    padding: 1em;
+}
+.texts1{
+    position: absolute;
+    display: inline;
+    top: 35%;
+    color: white;
+}
+.middletext{
+    text-align: center;
+    font-size:3em;
+}
+.colorlib{
+    text-align: center;
+}
+.main{
+    width: 100%;
+    height: 83 0vh;
+    position: relative;
+}
+.bio{
+    width: 100%;
+    height: 125vh;
+    position: relative;
+    display: block;
+}
+.firstimg{
+    width: 35%;
+    position: absolute;
+    height: max-content;
+    left: 15%;
+    top: 9%;
+    z-index: 1;
+}
+.dots{
+    position: absolute;
+    display: block;
+    height: max-content;
+    z-index: -1;
+    top: 5%;
+    left: 42%;
+    width: 19%;
+    height: max-content;
+}
+.my-bio{
+    position: absolute;
+    left: 55%;
+    top: 10%;
+    z-index: 1;
+    width: 29%;
+    height: 40vh;
+}
+.my-bio h1{
+    font-weight: 500;
+    font-size: 3em;
+}
+.my-bio p{
+    padding-top: 1em;
+    font-size: 1.1em;
+    color: gray;
+    opacity: 0.9;
+}
+.progress-bars{
+    margin-top: 1em;
+}
+.progress-bars p{
+    padding: 0;
+    margin: 0;
+}
+.progress-bars{
+    width: 100%;
+    height: 50vh;
+}
+.progress-bars div{
+    width: 100%;
+    height: 0.5vh;
+    margin: 1em;
+    background-color: gray;
+    border-radius: 10vh;
+    opacity: 0.4;
+}
+.design::before{
+    content: "";
+    position: absolute;
+    border-radius: 10vh;
+    width: 85%;
+    height: 0.5vh;
+    background-color: green;
+}
+.design::after{
+    content: "85%";
+    position: relative;
+    color: white;
+    top: 1.5em;
+    left: 34em;
+    padding: 1%;
+    border-radius: 10%;
+    background-color: green;
+    width: 5%;
+    height: 0.5%;
+    font-size: 0.7em;
+}
+.html5::before{
+    content: "";
+    position: absolute;
+    border-radius: 10vh;
+    width: 98%;
+    height: 0.5vh;
+    background-color: green;
+}
+.html5::after{
+    content: "98%";
+    position: relative;
+    color: white;
+    top: 1.5em;
+    left: 39em;
+    padding: 1%;
+    border-radius: 10%;
+    background-color: green;
+    width: 5%;
+    height: 0.5%;
+    font-size: 0.7em;
+}
+.css3::before{
+    content: "";
+    position: absolute;
+    border-radius: 10vh;
+    width: 97%;
+    height: 0.5vh;
+    background-color: green;
+}
+.css3::after{
+    content: "97%";
+    position: relative;
+    color: white;
+    top: 1.5em;
+    left: 39em;
+    padding: 1%;
+    border-radius: 10%;
+    background-color: green;
+    width: 5%;
+    height: 0.5%;
+    font-size: 0.7em;
+}
+.wordpress::before{
+    content: "";
+    position: absolute;
+    border-radius: 10vh;
+    width: 88%;
+    height: 0.5vh;
+    background-color: green;
+}
+.wordpress::after{
+    content: "88%";
+    position: relative;
+    color: white;
+    top: 1.5em;
+    left: 35em;
+    padding: 1%;
+    border-radius: 10%;
+    background-color: green;
+    width: 5%;
+    height: 0.5%;
+    font-size: 0.7em;
+}
+.bootstrap::before{
+    content: "";
+    position: absolute;
+    border-radius: 10vh;
+    width: 92%;
+    height: 0.5vh;
+    background-color: green;
+}
+.bootstrap::after{
+    content: "92%";
+    position: relative;
+    color: white;
+    top: 1.5em;
+    left: 37em;
+    padding: 1%;
+    border-radius: 10%;
+    background-color: green;
+    width: 5%;
+    height: 0.5%;
+    font-size: 0.7em;
+}
+.flex-links{
+    margin: 0;
+    padding:0;
+    display: flex;
+}
+
+.hire-me{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    top: 30%;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+    bottom: 10%;
+    background-color: #a1c289;
+    width: 30%;
+    height: 7vh;
+    border-radius: 1.5em;
+    transition: 0.5s;
+}
+.hire-me:hover{
+    opacity: 0.5;
+    transition: 0.5s;
+}
+.download-cv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    top: 30%;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+    bottom: 10%;
+    left: 1%;
+    background-color: gray;
+    width: 30%;
+    height: 7vh;
+    border-radius: 1.5em;
+    transition: 0.5s;
+}
+.download-cv:hover{
+    opacity: 0.5;
+    transition: 0.5s;
+}
+.portfolio{
+    width: 100%;
+    height: 200vh;
+}
+.portfolio h1{
+    text-align: center;
+    font-weight: 400;
+    font-size: 3em;
+}
+.portfolio-list{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.portfolio-list a{
+    text-decoration: none;
+    color:gray;
+    opacity: 0.7;
+    padding-left: 1%;
+    transition: 0.5s;
+
+}
+.portfolio-list a:hover{
+    color:limegreen;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+.container{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 75%;
+    height: 110vh;
+    position: relative;
+}
+.images img{
+    width: 30%;
+    margin: 10px;
+    height: max-content;
+}
+.fourthimage{
+    position: absolute;
+    left: 2em;
+    bottom: 35%;
+}
+.services{
+    position: relative;
+    bottom: 5%;
+    width: 100%;
+    height: 70vh;
+    text-align: center;
+}
+.services h1{
+    font-weight: 400;
+    font-size: 3em;
+}
+.all-services{
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.all-services div{
+    position: relative;
+    margin-left: 1%;
+    margin-top: 10%;
+    width: 25%;
+    height: 45vh;
+    border: 1px solid lightgray;
+    border-radius: 3%;
+}
+.box1 p{
+    position: relative;
+    left: 15%;
+    margin-top: 10%;
+    width:  70%; 
+}
+.box2 p{
+    position: relative;
+    left: 15%;
+    margin-top: 10%;
+    width:  70%; 
+}
+.box3 p{
+    position: relative;
+    left: 15%;
+    margin-top: 10%;
+    width:  70%; 
+}
+.fa-computer{
+    color:#a1c289;
+    margin-top: 25%;
+    margin-bottom: 3%;
+    font-size: 2.5em;
+}
+.fa-binoculars{
+    color:#a1c289;
+    margin-top: 25%;
+    margin-bottom: 3%;
+    font-size: 2.5em;
+}
+.fa-basket-shopping{
+    color:#a1c289;
+    margin-top: 25%;
+    margin-bottom: 3%;
+    font-size: 2.5em;
+}
+.resume{
+    display: flex;
+    margin-top: 10%;
+    justify-content: center;
+    width: 100%;
+    height: 150vh;
+}
+.img-text{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 10%;
+    width: 80%;
+    height: 100vh;
+}
+.work-exp{
+    width: 57%;
+    height: 100vh;
+}
+.long-img{
+    width: max-content;
+    align-self: center;
+    height: 60vh;
+}
+.resume h4{
+    position: absolute;
+    font-weight: 400;
+    font-size: 3em;
+}
+.work-exp h5{
+    font-weight: 400;
+    font-size: 2em;
+}
+.block{
+    position: relative;
+    top: 7%;
+    width: 100%;
+    height: 8vh;
+}
+.firstblock{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 5vh;
+}
+.firstblock p{
+    font-size: 1.1em;
+}
+.secondblock{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 3vh;
+}
+.full-time{
+    width: 15%;
+    height: 4vh;
+    display: flex;
+    color: #578239;
+    justify-content: center;
+    align-items: center;
+    background-color: #a1c289;
+    border-radius: 3em;
+}
+.secondblock p{
+    display: inline;
+    opacity: 0.3;
+}
+.border-bottom{
+    margin-top: 3%;
+    margin-bottom: 3%;
+    border-bottom: 1px solid lightgray;
+}
+.education{
+    margin-top: 5%;
+    position: relative;
+    width: 100%;
+    height: 32.6vh;
+}
+.education h5{
+    margin-bottom: 5%;
+}
+.education .firstblock{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 5vh;
+}
+i{
+    opacity: 0.3;
+}
+.date p{
+    opacity: 0.3;
+    display: inline;
+    font-size: 0.8em;
+}
+.education .secondblock{
+    width: 100%;
+    height: 3vh;
+}
+.happy-clients h1{
+    position: relative;
+    top: 10%;
+    text-align: center;
+    font-weight: 400;
+    font-size: 3em;
+}
+.happy-clients{
+    width: 100%;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+.wrapping{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapped{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 80%;
+    height: 70vh;
+}
+.clients{
+    display: flex;
+    width: 40%;
+    height: 30vh;
+}
+.clients img{
+    width: max-content;
+    height: 10vh;
+    border-radius: 50%;
+}
+.comment{
+    display: flex;
+    align-items: center;
+    width: 75%;
+    height: 30vh;
+    background-color: white;
+    border-radius: 0.5em;
+    margin-left: 10px;
+}
+.comment p{
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: left;  
+    color: black;
+    opacity: 0.5;
+    word-spacing: 3px;
+}
+.medium{
+    margin-top: 50px;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+.medium h1{
+    text-align: center;
+    position: relative;
+    font-weight: 400;
+    font-size: 3em;
+}
+.blocks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70vh;
+}
+.dev{
+    width: 100%;
+    justify-content: center;
+    height: 15vh;
+    border-bottom: 1px solid lightgray;
+    margin-bottom: 30px;
+
+    
+}
+.devs{
+
+    width: 50%;
+}
+.words-time h2{
+    font-size: 1.8em;
+    font-weight: 400;
+}
+.words-time p{
+    letter-spacing: 4px;
+    opacity: 0.3;
+    font-size: 0.7em;
+}
+.date-time{
+    width: 20%;
+    height: 3vh;
+}
+.date-time p{
+    letter-spacing: 4px;
+    opacity: 0.3;
+    font-size: 0.7em;
+}
+.words-time{
+    display: flex;
+    justify-content: space-between;
+}
+.contact-me{
+    width: 100%;
+    height: 100vh;
+}
+.contact-me a{
+    text-decoration: none;
+    font-size: 0.7em;
+    font-weight: 900;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: #a1c289;
+    width: 20%;
+    height: 7vh;
+    border-radius: 3em;
+    transition: 0.5s;
+}
+.button:hover{
+    opacity: 0.9;
+}
+.contact-me h1{
+    text-align: center;
+    font-weight: 400;
+    font-size: 3em;
+}
+.contact-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+.all-contact{
+    position: relative;
+    display: flex;
+    align-items: center;
+    top: 10%;
+    width: 70%;
+    height: 100vh;
+}
+.abouts{
+    width: 60%;
+    height: 100vh;
+
+}
+.name{
+    width: 45%;
+    background-color: white;
+    display: inline-block;
+}
+.lastname{
+    margin-left: 50px;
+    width: 47%;
+    background-color: white;
+    display: inline-block;
+}
+.email{
+    margin-top: 30px;
+    width: 100%;
+    background-color: white;
+    display: inline-block;
+}
+#message{
+    position: relative;
+    top: 50%;
+}
+label{
+    opacity: 0.5;
+}
+textarea{
+    margin-top: 30px;
+    outline: none;
+    display: block;
+    width: 100%;
+    border: none;
+    font-size:1.5em;
+    background-color: transparent;
+    border-radius: 0;
+    background-color: none;
+}
+input{
+    margin-top: 30px;
+    outline: none;
+    display: block;
+    width: 100%;
+    border: none;
+    font-size: 1.5em;
+    background-color: transparent;
+    border-radius: 0;
+    background-color: none;
+}
+.info{
+    display:flex;
+    justify-content: center;
+    width: 40%;
+    height: 100vh;
+}
+.info h4{
+    text-align: left;
+    font-weight: 400;
+}
+.contact-info{
+    position: relative;
+    left: 20%;
+    width: 80%;
+    height: 50vh;
+}
+.contact p{
+    padding-left: 10px;
+    display: inline;
+}
+.contact i{
+    font-size: 0.8em;
+}
+.fa-location-dot{
+    color: black;
+}
+.contact{
+    position: relative;
+    top:10%;
+}
+.location-black{
+    padding-bottom: 20px;
+}
+.location{
+    padding-bottom: 20px;
+}
+.location p{
+    color: #578239;
+}
+.location i{
+    color:#578239;
+}
+.footer{
+    display: flex;
+    position: relative;
+    justify-content:center ;
+    align-items: center;
+    width: 100%;
+    height: 50vh;
+    background-color: whitesmoke;
+}
+.about-orbit{
+    width: 30%;
+    height: 50vh;
+    padding-top: 30px;
+}
+.nsa{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    height: 50vh;
+}
+.orbit h4{
+    font-weight: 500;
+    font-size: 1.1em;
+    padding-bottom: 30px;
+}
+.connect{
+    padding-top: 30px;
+}
+.orbit-wrapped{
+    width: 81%;
+    display: flex;
+    justify-content: center;
+}
+.socials{
+    list-style-type: none;
+    display: flex;
+}
+.socials a{
+    display: flex;
+    align-items: center;
+    font-size: 0.7em;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+}
+.socials a::before{
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    width: 1.5%;
+    height:3vh;
+    background-color: gray;
+}
+.socials a:hover::before{
+    background-color:#a1c289;
+}
+.footer h4{
+    font-weight: 500;
+    font-size: 1.1em;
+    padding-bottom: 30px;
+}
+.navigation{
+    padding-top: 30px;
+    width: 30%;
+}
+.navigation ul{
+    list-style: none;
+}
+.navigation ul a{
+    color: gray;
+    opacity: 0.8;
+    text-decoration: none;
+}
+.navigation li{
+    padding: 6px;
+}
